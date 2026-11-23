@@ -6,10 +6,10 @@
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | PROFILE-CURRENT-001 |
-| Version（バージョン） | 0.37 |
+| Version（バージョン） | 0.38 |
 | Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-10-18 |
-| Last Updated（最終更新日） | 2026-11-09 |
+| Last Updated（最終更新日） | 2026-11-23 |
 | Owner（管理者） | Takashi Oikawa |
 | Related Documents（関連文書） | ../README.md / ../CONSTITUTION.md / ../AGENTS.md |
 
@@ -23,6 +23,7 @@ Repository Purpose は LEARNING（2026-10-31、利用者が明示）。
 
 ## Completed（完了）
 
+- 2026-11-23：User指示により、READMEのDokoTsubu見出しから案内リンクを外し、「リンク一時停止中」とSQLite移行予定・再開時期未定を記載した。アプリ説明、2026-10-23の閲覧状態、2026-10-31の更新記録、直近5件、他教材は変更していない。SQLite移行、Repository、Vercel、Aivenは未変更。開始時のCURRENT記載は実Git状態と不一致だった。未Commitはなく、ローカル `d38b5912c6df93bdca63b808c4250e4478dfdd8c` を `origin/main` の `5ab24b788701d2a4ea80d93e29a957f353fae527` へfast-forwardした。UserのCommit・Push指示に基づき、READMEと本ファイルを保存する。保存と公開プロフィール表示の成否はPush後に確認する。
 - 2026-11-09：User指示により、READMEの直近更新履歴のうち2026-11-09のAI活用入門の変更概要だけを指定文言へ置換した。教材更新欄、他の日付・教材・リンク・表示は変更していない。開始時のローカルmainは `2b5232d7f036ebf41d72a2f5568af290b682cbf7` でclean、取得したorigin/mainは `ea7e6f50b94bb011b4847ea155c9364f4f0f46b1` で2件先行していたためfast-forwardした。Commit・Pushは未実施。
 - 2026-11-02：Userから生徒用マニュアルのCommit・Pushとプロフィール更新履歴の更新指示を受領。講師正本 `1e10e6b37a9465ccdeb1fdff28e921eca1f5df70` と配布先 `d8ea080cb25df1f46625f9d67dc77850c870df6a` の生徒用本文はblob `395712f4c6de9abf39793177f5a6720c3b394e98` で一致。[配布run 41443539044](https://github.com/t-oikawa-sendai/ai-setup-materials/actions/runs/41443539044)と[プロフィール受信run 41443566668](https://github.com/t-oikawa-sendai/t-oikawa-sendai/actions/runs/41443566668)はsuccess。自動更新を既存Dev cloneへfast-forwardで取り込んだ後、READMEのAI教材更新欄と11月2日の履歴行だけを具体的な説明へ変更。日付降順5件・他教材・リンク・画像を保持し、同日・古い通知が説明を上書きしないことを既存scriptで確認した。この記録とREADMEをUser承認に基づき保存する。保存・公開表示の成否はPush後に確認する。
 - 2026-10-31：利用者の指示により、プロフィールREADMEの表示名を「DokoTsubu Version3」へ変更し、Version 3のVercel公開、画面画像・設計図の更新、文書整備の完了扱いを変更概要と直近5件に反映した。根拠は `dokoTsubu-platform` のGitHub `main`（`b0344d215487aad9482139ceded04b39142e03d6`）。DokoTsubu本体の各文書のStatus欄は変更していない。
@@ -60,14 +61,15 @@ Repository Purpose は LEARNING（2026-10-31、利用者が明示）。
 
 ## Current（現在）
 
-- ローカル `main` は `ea7e6f50b94bb011b4847ea155c9364f4f0f46b1` から、READMEの2026-11-09のAI活用入門履歴1行と本ファイルだけが未Commitである。Commit・Pushは未実施。
+- ローカル `main` は `5ab24b788701d2a4ea80d93e29a957f353fae527` と一致したあと、READMEのDokoTsubu案内と本ファイルをUserのCommit・Push指示に基づき保存する。保存と公開プロフィール表示の成否はPush後に確認する。
+- DokoTsubuの見出しは「DokoTsubu Version3（リンク一時停止中）」で、案内URLはない。公開方針は一般公開のまま、プロフィール上の案内リンクだけを一時停止している。SQLiteへの移行は予定であり未実施。案内リンクの再開時期は未定。
 - READMEの直近5件は、2026-11-09・11-07・11-02のAI活用入門、2026-10-31のDokoTsubu Version3、2026-10-29のAI活用入門。2026-11-09の履歴の変更概要はUser指定文言である。AI教材更新欄の日付は2026-11-09で、変更概要は自動更新の定型文のままである。
 - 2026-10-24：既存のローカルCloneをGitHub `main` の `919a06d` までfast-forwardで同期した。その後、READMEのJEV更新を `f0514f1` でPushし、GitHub上のREADMEファイルで反映を確認した。
 - プロフィールRepositoryはPublic、default branchはmain。公開プロフィールOverviewにREADME「教材案内」が表示されている。
 - READMEは公開方針と実状態を区別し、講師用正本への生徒向けリンクを掲載していない。直近5件を管理し、AI活用入門の指定2欄のみ配布実績に応じた自動更新の対象としている。
 - AI活用入門の説明文はmainへ反映済みで、以前の公開プロフィールOverviewでも表示確認済み。直近5件から古いAI履歴が外れると停止した[run 40441625606](https://github.com/t-oikawa-sendai/t-oikawa-sendai/actions/runs/40441625606)の不具合は修正・GitHub反映済み。配布元から再通知した[run 40448246269](https://github.com/t-oikawa-sendai/t-oikawa-sendai/actions/runs/40448246269)の成功とREADME自動更新を確認した。2026-10-27時点では新日付を公開プロフィールOverviewで確認する作業は未実施だった。今回更新した2欄は2026-10-29に公開HTMLで確認済み。
 - 明るい大理石調の上下バナーと背景なしの上部タイトルはmainに反映済み。公開プロフィールOverviewで、指定順5教材、案内文、ポートフォリオ参考資料2リンクと合わせて表示確認済み。
-- READMEには「DokoTsubu Version3」と「楽譜リーダー（Prototype）」の見出しを掲載する。
+- READMEのDokoTsubu見出しは案内リンクなしの「DokoTsubu Version3（リンク一時停止中）」である。「楽譜リーダー（Prototype）」の見出しは維持する。
 - 設計文書管理入門の受講生向け配布RepositoryはPrivateのTemplate Repositoryであり、README・説明3文書・設計テンプレート7文書の計11ファイルが収録済みである。受講生個別のアクセスは未確認。
 
 ## Next（次）
