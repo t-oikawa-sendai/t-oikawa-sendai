@@ -64,8 +64,8 @@ MusicXMLの構造的な異常や要確認箇所を調べる試作中のCLIツー
 
 ## ポートフォリオ参考資料
 
-- [PF用READMEに必要な6つの要件](https://tar-beryl-a37.notion.site/PF-README-6-3ea23fed327480368814ceb00c30a20e)
-- [ポートフォリオ作成ガイド（参考）](https://tar-beryl-a37.notion.site/3e623fed327480f3a623ccc49e147165)
+- [PF用READMEの6つの要件-改訂版](https://nonstop-dust-50c.notion.site/PF-README-6-41b6c2f949ca8077a9a4dbd12410d9cf)
+- [ポートフォリオ作成ガイド-改訂版](https://nonstop-dust-50c.notion.site/41b6c2f949ca80128f49d6b327b12e3e)
 
 ## 最近の更新（直近5件）
 

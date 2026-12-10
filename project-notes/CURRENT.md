@@ -1,15 +1,15 @@
 # CURRENT（現在地点）
 
 <details>
-<summary>Document Info（文書情報）｜PROFILE-CURRENT-001｜0.37｜Draft</summary>
+<summary>Document Info（文書情報）｜PROFILE-CURRENT-001｜0.39｜Draft</summary>
 
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | PROFILE-CURRENT-001 |
-| Version（バージョン） | 0.38 |
+| Version（バージョン） | 0.39 |
 | Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-10-18 |
-| Last Updated（最終更新日） | 2026-11-23 |
+| Last Updated（最終更新日） | 2026-12-10 |
 | Owner（管理者） | Takashi Oikawa |
 | Related Documents（関連文書） | ../README.md / ../CONSTITUTION.md / ../AGENTS.md |
 
@@ -22,6 +22,8 @@ GitHubプロフィールを生徒向け教材の総合入口とし、教材概�
 Repository Purpose は LEARNING（2026-10-31、利用者が明示）。
 
 ## Completed（完了）
+
+- 2026-12-10：User指定により、READMEのポートフォリオ参考資料2件の表示名とURLを改訂版に変更した。他の教材案内と自動更新対象2欄は変更していない。ローカルmainは未Commit差分なしの状態からGitHub mainの `1416617c9e4b4cbce909a74fa9b24e7efd589755` へ早送り同期した。
 
 - 2026-11-23：User指示により、READMEのDokoTsubu見出しから案内リンクを外し、「リンク一時停止中」とSQLite移行予定・再開時期未定を記載した。アプリ説明、2026-10-23の閲覧状態、2026-10-31の更新記録、直近5件、他教材は変更していない。SQLite移行、Repository、Vercel、Aivenは未変更。開始時のCURRENT記載は実Git状態と不一致だった。未Commitはなく、ローカル `d38b5912c6df93bdca63b808c4250e4478dfdd8c` を `origin/main` の `5ab24b788701d2a4ea80d93e29a957f353fae527` へfast-forwardした。UserのCommit・Push指示に基づき、READMEと本ファイルを保存する。保存と公開プロフィール表示の成否はPush後に確認する。
 - 2026-11-09：User指示により、READMEの直近更新履歴のうち2026-11-09のAI活用入門の変更概要だけを指定文言へ置換した。教材更新欄、他の日付・教材・リンク・表示は変更していない。開始時のローカルmainは `2b5232d7f036ebf41d72a2f5568af290b682cbf7` でclean、取得したorigin/mainは `ea7e6f50b94bb011b4847ea155c9364f4f0f46b1` で2件先行していたためfast-forwardした。Commit・Pushは未実施。
@@ -61,9 +63,9 @@ Repository Purpose は LEARNING（2026-10-31、利用者が明示）。
 
 ## Current（現在）
 
-- ローカル `main` は `5ab24b788701d2a4ea80d93e29a957f353fae527` と一致したあと、READMEのDokoTsubu案内と本ファイルをUserのCommit・Push指示に基づき保存する。保存と公開プロフィール表示の成否はPush後に確認する。
+- ポートフォリオ参考資料2件の表示名とURLは、2026-12-10のUser指定値である。
 - DokoTsubuの見出しは「DokoTsubu Version3（リンク一時停止中）」で、案内URLはない。公開方針は一般公開のまま、プロフィール上の案内リンクだけを一時停止している。SQLiteへの移行は予定であり未実施。案内リンクの再開時期は未定。
-- READMEの直近5件は、2026-11-09・11-07・11-02のAI活用入門、2026-10-31のDokoTsubu Version3、2026-10-29のAI活用入門。2026-11-09の履歴の変更概要はUser指定文言である。AI教材更新欄の日付は2026-11-09で、変更概要は自動更新の定型文のままである。
+- READMEの直近5件は、2026-11-28・11-23・11-17・11-09・11-07のAI活用入門。2026-11-09の履歴の変更概要はUser指定文言である。AI教材更新欄の日付は2026-11-28で、変更概要は自動更新の定型文のままである。
 - 2026-10-24：既存のローカルCloneをGitHub `main` の `919a06d` までfast-forwardで同期した。その後、READMEのJEV更新を `f0514f1` でPushし、GitHub上のREADMEファイルで反映を確認した。
 - プロフィールRepositoryはPublic、default branchはmain。公開プロフィールOverviewにREADME「教材案内」が表示されている。
 - READMEは公開方針と実状態を区別し、講師用正本への生徒向けリンクを掲載していない。直近5件を管理し、AI活用入門の指定2欄のみ配布実績に応じた自動更新の対象としている。
