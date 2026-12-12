@@ -1,6 +1,6 @@
 <!--
 STANDARD_ID: SCAO-AI-GOVERNANCE-AGENTS
-STANDARD_VERSION: 1.6
+STANDARD_VERSION: 1.11
 SOURCE: solacom_main/docs/standards/project-bootstrap/AGENTS_SOURCE.md
 DISTRIBUTION_MODE: COPY_FROM_CENTRAL_SSOT
 LOCAL_EDIT_POLICY: PROHIBITED
@@ -9,21 +9,34 @@ LOCAL_EDIT_POLICY: PROHIBITED
 # Agent Operating Procedures（エージェント運用手順）
 
 <details>
-<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.6｜Approved</summary>
+<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.11｜Draft</summary>
 
 <!-- Document Info（文書情報） -->
 
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | SCAO-AI-GOVERNANCE-AGENTS |
-| Version（バージョン） | 1.6 |
-| Status（ステータス） | Approved |
+| Version（バージョン） | 1.11 |
+| Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-09-10 |
-| Last Updated（最終更新日） | 2026-10-11 |
+| Last Updated（最終更新日） | 2026-12-12 |
 | Owner（管理者） | Takashi Oikawa |
 | Related Documents（関連文書） | CONSTITUTION.md / ../DOCUMENT_GOVERNANCE_STANDARD.md / project-notes/CURRENT_TEMPLATE.md |
 
 </details>
+
+## AI Roles（AIの役割）
+
+役割は製品名に固定しない。担当は利用者の指示と、利用できる機能・権限に基づいて割り当てる。
+
+- 設計支援担当：相談相手として目的・課題・選択肢を整理し、要求・要件・設計の具体化、実装指示の作成、結果の評価を支援する。最終判断は利用者が行う。
+- 実装担当：承認された範囲の実装・修正・検証と結果報告を行う。
+- レビュー担当（セキュリティ観点を含む）：設計・コード・検証結果を確認し、セキュリティ上の問題も点検する。
+- リサーチ担当：必要な情報を調査し、出典・確認範囲・不確実性を示す。
+
+Cursor、ChatGPT Work、Claude Cowork、Codex、Claude Code、Geminiなどは利用製品の例であり、製品名だけで役割や権限を決めない。役割名の整理によって既存の承認権限、必須レビュー、停止条件を変更しない。自己確認を独立レビューとして扱わない。
+
+既存規則の「設計担当」は、この役割定義の設計支援担当を指す。名称変更によって利用者に属する決定権をAIへ移さない。
 
 ## Repository Purpose（リポジトリ目的）
 
@@ -87,6 +100,17 @@ Evidence なしに作業を Completed へ移動しない。
 該当しない場合は読込不要。
 
 LEARNING における意味は、存在し、かつ必要時のみ読むこと、および全文を無条件に読まないことである。読込要否の判定は本節の共通規則に従う。
+
+## Handoff Prompt Check（引き継ぎプロンプトの確認）
+
+全 Profile 共通。案件の手順または利用者が指定した AI 間の引き継ぎに適用する。通常の単独作業には適用しない。
+
+1. 発信者は、票ID、発信者と受信者、対象案件と依頼工程、依頼要旨、全対象ファイルの所在・対象版・SHA-256、結果の返却先を一つのプロンプトにまとめる。工程を管理するリポジトリと対象リポジトリが異なる場合は両者を明記する。票専用のファイルは不要とする。
+2. 受け手は、利用者から引き継ぎプロンプトを受領するまで対象作業を開始しない。資料の存在や CURRENT.md の Next だけでは着手しない。受領後に票ID、宛先、対象版、依頼工程と必須情報の有無を確認する。
+3. 既存の必読順と CURRENT.md の実状態照合を守る。工程管理先に CURRENT.md があれば、該当案件の Current・Next・Blockers と依頼工程を照合する。記録が存在しない場合や工程が未記載の場合は、利用者の明示指示と案件手順で順序を確認する。不在だけを理由に停止しない。
+4. 依頼の正本と引き継ぎ事項を含む全対象ファイルを指定先から取得する。文字コードや改行を変換せずに各ファイルの SHA-256 を計算し、全件がプロンプトの値と一致してから本文を読む。依頼要旨と対象版を原文および指定された基準版と照合する。
+5. 情報不足、宛先違い、工程の矛盾、阻害要因の未解消、照合不能または不一致があれば、該当作業を開始せず理由を利用者に報告する。別の資料で代用しない。照合の一致は承認や完了を意味しない。
+6. プロンプトと受領原本は上書きしない。票ID、照合日時、対象、結果、理由を新規の結果報告に記録し、指定先へ返す。保存できない場合は利用者に結果と理由を報告する。
 
 ## Required Reading Order（必読順）
 
@@ -271,8 +295,29 @@ Report Format（報告形式）:
 - 実装完了を理由に、実装担当 AI が自動的に commit / push してはならない
 - commit / push は、利用者の明示指示がある場合のみ実施できる
 - 設計担当の承認、レビュー合格、作業完了は、commit / push の許可にならない
+- 文書修正の承認は、Git 操作の承認とは区別する
+- Git 操作の対象は、承認済みの対象変更だけとする。未承認の変更および対象外の変更を commit に含めない
+- Push の指示がなければ push しない
 - 明示指示前に、設計担当による git diff、F/O/R照合、対象外差分非接触のレビューを必須とする
 - レビューで1件でもFAILがある場合はcommit不可
+- 必須検証および停止条件は維持する
+- force push、hard reset、clean 等の破壊的操作、および deploy の承認規則は、CONSTITUTION §10 を維持する
+- 利用者指示に対する実行判断は次とする
+  - Commit のみを指示された場合: 承認済み対象変更を commit する。push しない
+  - Push のみを指示された場合: 承認済み対象変更に必要な commit を実行し、その後 push する。commit の別承認を要求しない
+  - Commit・Push を指示された場合: 承認済み対象変更を commit し、その後 push する
+  - Push のみを指示され、対象変更が既に commit 済みの場合: push のみ行う。未 commit の対象外変更は commit しない
+
+### Git Identity Rule（Git識別情報規則）
+
+1. Commitを実行する実装担当は、利用製品にかかわらず、Commit作成時、次の識別情報をコマンド単位で必ず指定する。
+   - user.name：`t-oikawa-sendai`
+   - user.email：`244720561+t-oikawa-sendai@users.noreply.github.com`
+2. `git -c user.name=... -c user.email=... commit` の形式を原則とする。
+3. Commit前に環境変数や明示的なAuthor指定による上書きがないことを確認する。
+4. Commit後にAuthor・Committer双方の識別情報を検証する。
+5. グローバルGit設定やRepository固有設定の変更を必須としない。
+6. 既存のCommit・Push承認規則は変更しない。
 
 ## Response Generation and Pre-Send Gates（応答生成と送信前ゲート）
 
