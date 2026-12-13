@@ -1,6 +1,6 @@
 <!--
 STANDARD_ID: SCAO-AI-GOVERNANCE-AGENTS
-STANDARD_VERSION: 1.11
+STANDARD_VERSION: 1.12
 SOURCE: solacom_main/docs/standards/project-bootstrap/AGENTS_SOURCE.md
 DISTRIBUTION_MODE: COPY_FROM_CENTRAL_SSOT
 LOCAL_EDIT_POLICY: PROHIBITED
@@ -9,17 +9,17 @@ LOCAL_EDIT_POLICY: PROHIBITED
 # Agent Operating Procedures（エージェント運用手順）
 
 <details>
-<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.11｜Draft</summary>
+<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.12｜Draft</summary>
 
 <!-- Document Info（文書情報） -->
 
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | SCAO-AI-GOVERNANCE-AGENTS |
-| Version（バージョン） | 1.11 |
+| Version（バージョン） | 1.12 |
 | Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-09-10 |
-| Last Updated（最終更新日） | 2026-12-12 |
+| Last Updated（最終更新日） | 2026-12-13 |
 | Owner（管理者） | Takashi Oikawa |
 | Related Documents（関連文書） | CONSTITUTION.md / ../DOCUMENT_GOVERNANCE_STANDARD.md / project-notes/CURRENT_TEMPLATE.md |
 
@@ -111,6 +111,14 @@ LEARNING における意味は、存在し、かつ必要時のみ読むこと�
 4. 依頼の正本と引き継ぎ事項を含む全対象ファイルを指定先から取得する。文字コードや改行を変換せずに各ファイルの SHA-256 を計算し、全件がプロンプトの値と一致してから本文を読む。依頼要旨と対象版を原文および指定された基準版と照合する。
 5. 情報不足、宛先違い、工程の矛盾、阻害要因の未解消、照合不能または不一致があれば、該当作業を開始せず理由を利用者に報告する。別の資料で代用しない。照合の一致は承認や完了を意味しない。
 6. プロンプトと受領原本は上書きしない。票ID、照合日時、対象、結果、理由を新規の結果報告に記録し、指定先へ返す。保存できない場合は利用者に結果と理由を報告する。
+
+### LOO Handoff（LOOの引き継ぎ）
+
+この追記の適用先は `t-oikawa-sendai/lecture-operations-optimization` の引き継ぎに限る。票仕様の正本は、同Repositoryの `docs/design/LOO_HANDOFF_TICKET_SPEC.md` である。他の案件は共通手順1〜6を適用する。
+
+LOOの引き継ぎプロンプトは、票仕様の正本が定める5項目で作成する。共通手順1で求める情報のうち、票仕様が票面への記載を求めない情報は、票が参照する依頼原文に記載する。受け手は、SHA-256の一致を確認した後に依頼原文を読み、着手条件を照合する。
+
+発信者は、票仕様の正本にある空の雛形を複製し、見出しと順序を維持して記入する。受け手は、着手前に同じ正本を参照し、書式と必須項目への適合を確認する。
 
 ## Required Reading Order（必読順）
 
