@@ -1,6 +1,6 @@
 <!--
 STANDARD_ID: SCAO-AI-GOVERNANCE-AGENTS
-STANDARD_VERSION: 1.12
+STANDARD_VERSION: 1.13
 SOURCE: solacom_main/docs/standards/project-bootstrap/AGENTS_SOURCE.md
 DISTRIBUTION_MODE: COPY_FROM_CENTRAL_SSOT
 LOCAL_EDIT_POLICY: PROHIBITED
@@ -9,14 +9,14 @@ LOCAL_EDIT_POLICY: PROHIBITED
 # Agent Operating Procedures（エージェント運用手順）
 
 <details>
-<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.12｜Draft</summary>
+<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.13｜Draft</summary>
 
 <!-- Document Info（文書情報） -->
 
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | SCAO-AI-GOVERNANCE-AGENTS |
-| Version（バージョン） | 1.12 |
+| Version（バージョン） | 1.13 |
 | Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-09-10 |
 | Last Updated（最終更新日） | 2026-12-13 |
@@ -119,6 +119,8 @@ LEARNING における意味は、存在し、かつ必要時のみ読むこと�
 LOOの引き継ぎプロンプトは、票仕様の正本が定める5項目で作成する。共通手順1で求める情報のうち、票仕様が票面への記載を求めない情報は、票が参照する依頼原文に記載する。受け手は、SHA-256の一致を確認した後に依頼原文を読み、着手条件を照合する。
 
 発信者は、票仕様の正本にある空の雛形を複製し、見出しと順序を維持して記入する。受け手は、着手前に同じ正本を参照し、書式と必須項目への適合を確認する。
+
+判断材料の作成、Ownerの判断確認、実行票の発行可否は、同Repositoryの `docs/design/06_OPERATION_AND_HANDOFF.md` §5.7 に従う。票の記入と受け手の照合には本節および共通手順を適用する。
 
 ## Required Reading Order（必読順）
 
