@@ -1,15 +1,15 @@
 # CURRENT（現在地点）
 
 <details>
-<summary>Document Info（文書情報）｜PROFILE-CURRENT-001｜0.39｜Draft</summary>
+<summary>Document Info（文書情報）｜PROFILE-CURRENT-001｜0.40｜Draft</summary>
 
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | PROFILE-CURRENT-001 |
-| Version（バージョン） | 0.39 |
+| Version（バージョン） | 0.40 |
 | Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-10-18 |
-| Last Updated（最終更新日） | 2026-12-10 |
+| Last Updated（最終更新日） | 2026-12-16 |
 | Owner（管理者） | Takashi Oikawa |
 | Related Documents（関連文書） | ../README.md / ../CONSTITUTION.md / ../AGENTS.md |
 
@@ -22,6 +22,8 @@ GitHubプロフィールを生徒向け教材の総合入口とし、教材概�
 Repository Purpose は LEARNING（2026-10-31、利用者が明示）。
 
 ## Completed（完了）
+
+- 2026-12-16：Owner指示により、DokoTsubu Version3の見出しと公開方針を停止前（5ab24b7）に戻した。教材URLの匿名アクセスでHTTP 200を確認。必須文書不足の停止は今回の復旧と記録に限りOwnerが例外を承認。
 
 - 2026-12-10：User指定により、READMEのポートフォリオ参考資料2件の表示名とURLを改訂版に変更した。他の教材案内と自動更新対象2欄は変更していない。ローカルmainは未Commit差分なしの状態からGitHub mainの `1416617c9e4b4cbce909a74fa9b24e7efd589755` へ早送り同期した。
 
@@ -64,14 +66,14 @@ Repository Purpose は LEARNING（2026-10-31、利用者が明示）。
 ## Current（現在）
 
 - ポートフォリオ参考資料2件の表示名とURLは、2026-12-10のUser指定値である。
-- DokoTsubuの見出しは「DokoTsubu Version3（リンク一時停止中）」で、案内URLはない。公開方針は一般公開のまま、プロフィール上の案内リンクだけを一時停止している。SQLiteへの移行は予定であり未実施。案内リンクの再開時期は未定。
+- DokoTsubu Version3の案内先は https://github.com/t-oikawa-sendai/dokoTsubu-platform 。アプリやDBの稼働状態は確認対象外。
 - READMEの直近5件は、2026-11-28・11-23・11-17・11-09・11-07のAI活用入門。2026-11-09の履歴の変更概要はUser指定文言である。AI教材更新欄の日付は2026-11-28で、変更概要は自動更新の定型文のままである。
 - 2026-10-24：既存のローカルCloneをGitHub `main` の `919a06d` までfast-forwardで同期した。その後、READMEのJEV更新を `f0514f1` でPushし、GitHub上のREADMEファイルで反映を確認した。
 - プロフィールRepositoryはPublic、default branchはmain。公開プロフィールOverviewにREADME「教材案内」が表示されている。
 - READMEは公開方針と実状態を区別し、講師用正本への生徒向けリンクを掲載していない。直近5件を管理し、AI活用入門の指定2欄のみ配布実績に応じた自動更新の対象としている。
 - AI活用入門の説明文はmainへ反映済みで、以前の公開プロフィールOverviewでも表示確認済み。直近5件から古いAI履歴が外れると停止した[run 40441625606](https://github.com/t-oikawa-sendai/t-oikawa-sendai/actions/runs/40441625606)の不具合は修正・GitHub反映済み。配布元から再通知した[run 40448246269](https://github.com/t-oikawa-sendai/t-oikawa-sendai/actions/runs/40448246269)の成功とREADME自動更新を確認した。2026-10-27時点では新日付を公開プロフィールOverviewで確認する作業は未実施だった。今回更新した2欄は2026-10-29に公開HTMLで確認済み。
 - 明るい大理石調の上下バナーと背景なしの上部タイトルはmainに反映済み。公開プロフィールOverviewで、指定順5教材、案内文、ポートフォリオ参考資料2リンクと合わせて表示確認済み。
-- READMEのDokoTsubu見出しは案内リンクなしの「DokoTsubu Version3（リンク一時停止中）」である。「楽譜リーダー（Prototype）」の見出しは維持する。
+- 「楽譜リーダー（Prototype）」の見出しは維持する。
 - 設計文書管理入門の受講生向け配布RepositoryはPrivateのTemplate Repositoryであり、README・説明3文書・設計テンプレート7文書の計11ファイルが収録済みである。受講生個別のアクセスは未確認。
 
 ## Next（次）
