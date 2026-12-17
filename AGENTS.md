@@ -1,6 +1,6 @@
 <!--
 STANDARD_ID: SCAO-AI-GOVERNANCE-AGENTS
-STANDARD_VERSION: 1.13
+STANDARD_VERSION: 1.14
 SOURCE: solacom_main/docs/standards/project-bootstrap/AGENTS_SOURCE.md
 DISTRIBUTION_MODE: COPY_FROM_CENTRAL_SSOT
 LOCAL_EDIT_POLICY: PROHIBITED
@@ -9,17 +9,17 @@ LOCAL_EDIT_POLICY: PROHIBITED
 # Agent Operating Procedures（エージェント運用手順）
 
 <details>
-<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.13｜Draft</summary>
+<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.14｜Draft</summary>
 
 <!-- Document Info（文書情報） -->
 
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | SCAO-AI-GOVERNANCE-AGENTS |
-| Version（バージョン） | 1.13 |
+| Version（バージョン） | 1.14 |
 | Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-09-10 |
-| Last Updated（最終更新日） | 2026-12-13 |
+| Last Updated（最終更新日） | 2026-12-17 |
 | Owner（管理者） | Takashi Oikawa |
 | Related Documents（関連文書） | CONSTITUTION.md / ../DOCUMENT_GOVERNANCE_STANDARD.md / project-notes/CURRENT_TEMPLATE.md |
 
@@ -121,6 +121,21 @@ LOOの引き継ぎプロンプトは、票仕様の正本が定める5項目で�
 発信者は、票仕様の正本にある空の雛形を複製し、見出しと順序を維持して記入する。受け手は、着手前に同じ正本を参照し、書式と必須項目への適合を確認する。
 
 判断材料の作成、Ownerの判断確認、実行票の発行可否は、同Repositoryの `docs/design/06_OPERATION_AND_HANDOFF.md` §5.7 に従う。票の記入と受け手の照合には本節および共通手順を適用する。
+
+## Repository-specific Rules（リポジトリ固有規則）
+
+本節は全 Profile 共通である。
+
+- Repository固有の作業規則は、必要な場合に当該Repositoryの `/REPOSITORY_RULES.md` を唯一の編集正本として管理する。管理対象は当該Repository固有の資産・正本配置・作業制約・配布境界・検証等の運用規則とし、機能仕様・設計、CURRENT、Decision、変更履歴の正本を代替・複製しない。中央管理コピーの `/AGENTS.md` および `/CONSTITUTION.md` は独自編集しない。承認のない既存固有規則の廃止・移管・置換を行わない。
+- CURRENT.md Reading Ruleを維持し、Purpose別 Required Reading Orderの `/CONSTITUTION.md` の直後、残りの必読文書の前に、`/REPOSITORY_RULES.md` が存在する場合は本文とDocument Infoを読む。存在しないことを確認でき、今回の作業に必要な正本として指定されていなければ、既存Profileの規則で続行する。存在するのに本文を取得できない、存在・不存在を確認できない、必要な正本として指定されているのに欠落している場合は、理由を報告し当該Repositoryでの変更・Commit・Push・その他の状態変更を伴うGit操作・配布を停止する。読取専用調査は続行できる。
+- 固有規則の配置・制定・改訂・廃止、固有制約の追加にはUserの明示承認を必要とする。
+  - Document Info の Status: Approved を User承認済みの表示とする。Status を Approved へ変更してよいのは、User の明示承認がある場合だけとする。通常の読込時には別の承認記録を要求しない。Approved版の内容改訂にもファイル単位でUserの明示承認を必要とする。mainへの保存だけを承認とみなさない。
+  - 未承認の案は有効版の固定パスに置かず、改訂中も既存Approved版を置換しない。
+  - 固定パスにApproved以外の状態又は状態が確認できない版が存在する場合、既知の未承認差分又は承認不整合を検出した場合は、当該版を適用せず、固有規則の読込失敗時と同じ変更作業停止・読取調査の扱いとする。既存Approved版の規則を黙って無効化しない。
+  - 本Approved条件は固有規則に限り、中央管理コピーの既存Status運用を変更しない。
+- 固有規則は中央規則に反する例外・緩和を定めず、中央の承認・権限・安全・停止・Git操作規則を変更しない。承認済み固有規則は既存Document Precedenceの `Project-specific Confirmed Specification` の位置に置く。固有規則文書自体をF/O/R台帳の管理対象とせず、機能仕様その他の既存F/O/R管理対象・分類は変更しない。中央CONSTITUTION.md・AGENTS.mdとの衝突時は中央規則を優先し、CONSTITUTION.md §5.6に従って矛盾を報告し影響する作業を停止する。独断の修正・例外適用を行わない。
+- 制定・改訂時に中央規則との整合を確認しUser承認を得る。通常の作業開始時に追加の全件整合照合は要求しない。実際に発見した矛盾は前項に従う。既存の必読文書・関連正本の読込条件は変更しない。
+- 固有規則は通常の管理対象MarkdownとしてDOCUMENT_GOVERNANCE_STANDARDに従い、Document Infoを備える。変更記録は当該Repositoryの既存承認・履歴管理規則に従う。中央配布の対象とせず、中央標準の更新・導入時に自動生成、上書き、削除しない。各Profileの必須文書、既存の承認・停止条件を変更しない。
 
 ## Required Reading Order（必読順）
 
