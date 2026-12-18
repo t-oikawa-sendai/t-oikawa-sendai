@@ -1,15 +1,15 @@
 # CURRENT（現在地点）
 
 <details>
-<summary>Document Info（文書情報）｜PROFILE-CURRENT-001｜0.40｜Draft</summary>
+<summary>Document Info（文書情報）｜PROFILE-CURRENT-001｜0.41｜Draft</summary>
 
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | PROFILE-CURRENT-001 |
-| Version（バージョン） | 0.40 |
+| Version（バージョン） | 0.41 |
 | Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-10-18 |
-| Last Updated（最終更新日） | 2026-12-16 |
+| Last Updated（最終更新日） | 2026-12-18 |
 | Owner（管理者） | Takashi Oikawa |
 | Related Documents（関連文書） | ../README.md / ../CONSTITUTION.md / ../AGENTS.md |
 
@@ -17,7 +17,7 @@
 
 ## Purpose（目的）
 
-GitHubプロフィールを生徒向け教材の総合入口とし、教材概要・リンク・公開区分・直近5件の更新履歴を案内する。
+GitHubプロフィールを教材案内サイト https://t-oikawa-sendai.github.io/ への入口専用にする。教材一覧と更新状況の正本は教材案内サイト側とする。
 
 Repository Purpose は LEARNING（2026-10-31、利用者が明示）。
 
@@ -65,15 +65,11 @@ Repository Purpose は LEARNING（2026-10-31、利用者が明示）。
 
 ## Current（現在）
 
-- ポートフォリオ参考資料2件の表示名とURLは、2026-12-10のUser指定値である。
-- DokoTsubu Version3の案内先は https://github.com/t-oikawa-sendai/dokoTsubu-platform 。アプリやDBの稼働状態は確認対象外。
-- READMEの直近5件は、2026-11-28・11-23・11-17・11-09・11-07のAI活用入門。2026-11-09の履歴の変更概要はUser指定文言である。AI教材更新欄の日付は2026-11-28で、変更概要は自動更新の定型文のままである。
-- 2026-10-24：既存のローカルCloneをGitHub `main` の `919a06d` までfast-forwardで同期した。その後、READMEのJEV更新を `f0514f1` でPushし、GitHub上のREADMEファイルで反映を確認した。
-- プロフィールRepositoryはPublic、default branchはmain。公開プロフィールOverviewにREADME「教材案内」が表示されている。
-- READMEは公開方針と実状態を区別し、講師用正本への生徒向けリンクを掲載していない。直近5件を管理し、AI活用入門の指定2欄のみ配布実績に応じた自動更新の対象としている。
-- AI活用入門の説明文はmainへ反映済みで、以前の公開プロフィールOverviewでも表示確認済み。直近5件から古いAI履歴が外れると停止した[run 40441625606](https://github.com/t-oikawa-sendai/t-oikawa-sendai/actions/runs/40441625606)の不具合は修正・GitHub反映済み。配布元から再通知した[run 40448246269](https://github.com/t-oikawa-sendai/t-oikawa-sendai/actions/runs/40448246269)の成功とREADME自動更新を確認した。2026-10-27時点では新日付を公開プロフィールOverviewで確認する作業は未実施だった。今回更新した2欄は2026-10-29に公開HTMLで確認済み。
-- 明るい大理石調の上下バナーと背景なしの上部タイトルはmainに反映済み。公開プロフィールOverviewで、指定順5教材、案内文、ポートフォリオ参考資料2リンクと合わせて表示確認済み。
-- 「楽譜リーダー（Prototype）」の見出しは維持する。
+- 作業ツリーのREADMEは、教材案内サイト https://t-oikawa-sendai.github.io/ への入口専用である。上部バナー、見出しリンク、URL表示、下部バナーが同サイトを指す。教材一覧、ポートフォリオ参考資料、最近の更新、個別教材の見出しは作業ツリーのREADMEにない。Commit・Pushは未実施。
+- `.github/workflows/update-student-history.yml`、`scripts/update_profile_history.py`、`tests/test_update_profile_history.py` は作業ツリーから削除した。GitHub `main` には未反映。
+- バナー画像 `profile-banner-top.svg` と `profile-banner-bottom.svg` は残している。
+- GitHub `main` は `65b21e3d9062d4b4340084d6e48efabfe4f14cfd` のままである。変更前の教材一覧、ポートフォリオ参考資料、最近の更新、自動更新は、このcommitのREADMEに残っている。
+- プロフィールRepositoryはPublic、default branchはmain。今回のREADMEの公開Overview表示は未確認。
 - 設計文書管理入門の受講生向け配布RepositoryはPrivateのTemplate Repositoryであり、README・説明3文書・設計テンプレート7文書の計11ファイルが収録済みである。受講生個別のアクセスは未確認。
 
 ## Next（次）
