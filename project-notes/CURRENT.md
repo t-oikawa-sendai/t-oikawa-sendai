@@ -1,15 +1,15 @@
 # CURRENT（現在地点）
 
 <details>
-<summary>Document Info（文書情報）｜PROFILE-CURRENT-001｜0.41｜Draft</summary>
+<summary>Document Info（文書情報）｜PROFILE-CURRENT-001｜0.42｜Draft</summary>
 
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | PROFILE-CURRENT-001 |
-| Version（バージョン） | 0.41 |
+| Version（バージョン） | 0.42 |
 | Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-10-18 |
-| Last Updated（最終更新日） | 2026-12-18 |
+| Last Updated（最終更新日） | 2026-12-19 |
 | Owner（管理者） | Takashi Oikawa |
 | Related Documents（関連文書） | ../README.md / ../CONSTITUTION.md / ../AGENTS.md |
 
@@ -22,6 +22,8 @@ GitHubプロフィールを教材案内サイト https://t-oikawa-sendai.github.
 Repository Purpose は LEARNING（2026-10-31、利用者が明示）。
 
 ## Completed（完了）
+
+- 2026-12-18：プロフィールを教材案内サイトへの入口専用にする変更は、commit `54617976eaa873e3c4c209715873c5c83e030a81` でGitHub `main` とローカル `main` に保存済み。READMEの改訂と旧自動更新3ファイルの削除を同commitで確認した。公開Overviewの表示確認は未実施。
 
 - 2026-12-16：Owner指示により、DokoTsubu Version3の見出しと公開方針を停止前（5ab24b7）に戻した。教材URLの匿名アクセスでHTTP 200を確認。必須文書不足の停止は今回の復旧と記録に限りOwnerが例外を承認。
 
@@ -65,10 +67,10 @@ Repository Purpose は LEARNING（2026-10-31、利用者が明示）。
 
 ## Current（現在）
 
-- 作業ツリーのREADMEは、教材案内サイト https://t-oikawa-sendai.github.io/ への入口専用である。上部バナー、見出しリンク、URL表示、下部バナーが同サイトを指す。教材一覧、ポートフォリオ参考資料、最近の更新、個別教材の見出しは作業ツリーのREADMEにない。Commit・Pushは未実施。
-- `.github/workflows/update-student-history.yml`、`scripts/update_profile_history.py`、`tests/test_update_profile_history.py` は作業ツリーから削除した。GitHub `main` には未反映。
+- READMEは教材案内サイト https://t-oikawa-sendai.github.io/ への入口専用である。上部バナー、見出しリンク、URL表示、下部バナーが同サイトを指す。教材一覧、ポートフォリオ参考資料、最近の更新、個別教材の見出しはない。commit `54617976eaa873e3c4c209715873c5c83e030a81` でGitHub `main` とローカル `main` に反映済み。
+- `.github/workflows/update-student-history.yml`、`scripts/update_profile_history.py`、`tests/test_update_profile_history.py` の削除は、同commitでGitHub `main` とローカル `main` に反映済み。
 - バナー画像 `profile-banner-top.svg` と `profile-banner-bottom.svg` は残している。
-- GitHub `main` は `65b21e3d9062d4b4340084d6e48efabfe4f14cfd` のままである。変更前の教材一覧、ポートフォリオ参考資料、最近の更新、自動更新は、このcommitのREADMEに残っている。
+- 2026-12-19の是正着手前に、GitHub `main` とローカル `main` は `54617976eaa873e3c4c209715873c5c83e030a81` で一致した。是正後の先端はGit履歴を正とする。旧commit `65b21e3d9062d4b4340084d6e48efabfe4f14cfd` のREADMEと更新機能は履歴に残る。
 - プロフィールRepositoryはPublic、default branchはmain。今回のREADMEの公開Overview表示は未確認。
 - 設計文書管理入門の受講生向け配布RepositoryはPrivateのTemplate Repositoryであり、README・説明3文書・設計テンプレート7文書の計11ファイルが収録済みである。受講生個別のアクセスは未確認。
 
