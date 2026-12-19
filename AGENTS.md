@@ -1,6 +1,6 @@
 <!--
 STANDARD_ID: SCAO-AI-GOVERNANCE-AGENTS
-STANDARD_VERSION: 1.14
+STANDARD_VERSION: 1.15
 SOURCE: solacom_main/docs/standards/project-bootstrap/AGENTS_SOURCE.md
 DISTRIBUTION_MODE: COPY_FROM_CENTRAL_SSOT
 LOCAL_EDIT_POLICY: PROHIBITED
@@ -9,17 +9,17 @@ LOCAL_EDIT_POLICY: PROHIBITED
 # Agent Operating Procedures（エージェント運用手順）
 
 <details>
-<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.14｜Draft</summary>
+<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.15｜Draft</summary>
 
 <!-- Document Info（文書情報） -->
 
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | SCAO-AI-GOVERNANCE-AGENTS |
-| Version（バージョン） | 1.14 |
+| Version（バージョン） | 1.15 |
 | Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-09-10 |
-| Last Updated（最終更新日） | 2026-12-17 |
+| Last Updated（最終更新日） | 2026-12-19 |
 | Owner（管理者） | Takashi Oikawa |
 | Related Documents（関連文書） | CONSTITUTION.md / ../DOCUMENT_GOVERNANCE_STANDARD.md / project-notes/CURRENT_TEMPLATE.md |
 
@@ -121,6 +121,14 @@ LOOの引き継ぎプロンプトは、票仕様の正本が定める5項目で�
 発信者は、票仕様の正本にある空の雛形を複製し、見出しと順序を維持して記入する。受け手は、着手前に同じ正本を参照し、書式と必須項目への適合を確認する。
 
 判断材料の作成、Ownerの判断確認、実行票の発行可否は、同Repositoryの `docs/design/06_OPERATION_AND_HANDOFF.md` §5.7 に従う。票の記入と受け手の照合には本節および共通手順を適用する。
+
+LOOの引き継ぎで、票の対象成果物欄が示す依頼原文の所在がAI間共有であり、依頼原文または票から参照できる判断記録で当該経路の個別承認を確認できる場合、共通手順1・6の結果報告の返却先を次のとおり定める。AI間共有に依頼原文があるだけでは承認とみなさず、承認を確認できない場合は共通手順5に従う。既存のローカル引き継ぎの記録先（`.ai-handoff/`）は変更しない。
+
+既定と同じ返却先を票に記載しても別指定には当たらない。別の返却先は依頼原文に明記する。票だけに別指定がある場合、または票と依頼原文の指定が異なる場合は、共通手順5に従い該当作業に着手せず、理由を利用者に報告する。
+
+別指定がなければ、票の対象成果物欄で示された依頼原文を格納するAI間共有のフォルダを返却先とし、返却先の記載がないことだけを情報不足としない。着手前に返却先を一意に特定できなければ、共通手順5に従い該当作業に着手せず、理由を利用者に報告する。
+
+既定・別指定のいずれでも、返却先がフォルダの場合、受け手は結果報告を新規ファイルとして保存し、既存ファイルに追記も上書きもしない。保存できない場合は、共通手順6に従い結果と理由を利用者に報告する。
 
 ## Repository-specific Rules（リポジトリ固有規則）
 
