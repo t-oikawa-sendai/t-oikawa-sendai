@@ -1,6 +1,6 @@
 <!--
 STANDARD_ID: SCAO-AI-GOVERNANCE-AGENTS
-STANDARD_VERSION: 1.15
+STANDARD_VERSION: 1.16
 SOURCE: solacom_main/docs/standards/project-bootstrap/AGENTS_SOURCE.md
 DISTRIBUTION_MODE: COPY_FROM_CENTRAL_SSOT
 LOCAL_EDIT_POLICY: PROHIBITED
@@ -9,17 +9,17 @@ LOCAL_EDIT_POLICY: PROHIBITED
 # Agent Operating Procedures（エージェント運用手順）
 
 <details>
-<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.15｜Draft</summary>
+<summary>Document Info（文書情報）｜SCAO-AI-GOVERNANCE-AGENTS｜1.16｜Draft</summary>
 
 <!-- Document Info（文書情報） -->
 
 | Item（項目） | Value（値） |
 |---|---|
 | Document ID（文書ID） | SCAO-AI-GOVERNANCE-AGENTS |
-| Version（バージョン） | 1.15 |
+| Version（バージョン） | 1.16 |
 | Status（ステータス） | Draft |
 | Created Date（作成日） | 2026-09-10 |
-| Last Updated（最終更新日） | 2026-12-19 |
+| Last Updated（最終更新日） | 2026-12-21 |
 | Owner（管理者） | Takashi Oikawa |
 | Related Documents（関連文書） | CONSTITUTION.md / ../DOCUMENT_GOVERNANCE_STANDARD.md / project-notes/CURRENT_TEMPLATE.md |
 
@@ -111,6 +111,11 @@ LEARNING における意味は、存在し、かつ必要時のみ読むこと�
 4. 依頼の正本と引き継ぎ事項を含む全対象ファイルを指定先から取得する。文字コードや改行を変換せずに各ファイルの SHA-256 を計算し、全件がプロンプトの値と一致してから本文を読む。依頼要旨と対象版を原文および指定された基準版と照合する。
 5. 情報不足、宛先違い、工程の矛盾、阻害要因の未解消、照合不能または不一致があれば、該当作業を開始せず理由を利用者に報告する。別の資料で代用しない。照合の一致は承認や完了を意味しない。
 6. プロンプトと受領原本は上書きしない。票ID、照合日時、対象、結果、理由を新規の結果報告に記録し、指定先へ返す。保存できない場合は利用者に結果と理由を報告する。
+
+   - **次の発信者**　以下の「宛先と終了」により次の受け手が定まる場合、結果を返す受け手は次の発信者となり、票作成の別指示を待たず、結果の返却と同時に、手順1を満たす次の受け手宛ての引き継ぎプロンプト（次票）を作成して利用者に提示する。利用者宛ての結果だけで代替しない。
+   - **宛先と終了**　利用者の指示、依頼原文、案件手順に定められた次工程または終了に従い、既存の必須レビュー・承認条件を維持する。次工程も終了も指定されていない場合は、当該作業を依頼したAIがいれば、そのAI宛てに結果評価の次票を作成する。結果を返すために票を作成しただけのAIは新たな依頼者とせず、元の依頼関係に従う。利用者がAIの依頼票を取り次いだ場合も同じとする。利用者自身の直接依頼で次工程の定めがなければ、利用者への結果返却で終了する。AI Rolesだけから次工程や宛先を推定しない。「返却票のみ」など提示範囲の指定だけでは、必要な次票を省略しない。
+   - **提示方法**　返却時の提示は、利用者宛ての結果と次の受け手宛ての票を区別した成果物回答（CONSTITUTION.md §13.4）として扱う。提示は自動送信、次工程への着手または実行の承認を意味しない。
+   - **発行保留と再開**　直接依頼か取次ぎかを判別できない、必要な宛先・工程を一意に特定できない、必須情報に不足・矛盾がある、または案件の発行条件を満たさない場合は、該当する票を保留し、理由と必要な対応を結果に明記する。新たな工程や自己宛ての評価依頼を作らない。同じ作業の継続中または再開時に発行条件が揃ったことを確認できた場合に限り、票作成の再指示を待たずに提示する。継続監視は求めない。LOOには下記のLOO Handoff節を併せて適用する。
 
 ### LOO Handoff（LOOの引き継ぎ）
 
